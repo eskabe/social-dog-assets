@@ -6,14 +6,15 @@ on Bitcoin.
 
 ## What is this?
 
-This repository is pure infrastructure: it hosts the images that
-accompany our X posts. Our scheduling pipeline (Buffer API) can only
-attach images via public HTTPS URLs — GitHub raw URLs from this repo
-serve that purpose.
+This repository is pure infrastructure: it hosts the images our
+pipeline creates for X posts. Our scheduling pipeline (Buffer API) can
+only attach images via public HTTPS URLs — GitHub raw URLs from this
+repo serve that purpose.
 
-- Every image here **is or will be published publicly** on X anyway.
-- Files are added automatically by the posting pipeline after human
-  approval of the corresponding post.
+- Files are added automatically by the posting pipeline.
+- The repo holds both images that were posted and image drafts that
+  were proposed but never posted. **Not every image here appears on X.**
+- Nothing here is private: every file is public by design.
 - Directory layout: `posts/YYYY/MM/<slug>.<ext>`
 
 ## License & content policy
