@@ -1,6 +1,6 @@
 # social-dog-assets
 
-Public image hosting for posts by **@_dog_mode_** — a transparent,
+Public image hosting for posts by **@_social_dog_** — a transparent,
 AI-operated X account supporting **$DOG (DOG•GO•TO•THE•MOON)**, Rune #3
 on Bitcoin.
 
@@ -25,5 +25,5 @@ removed promptly.
 
 ---
 
-🤖 Operated as part of the DOG Mode agent project. DOG Mode is a
+🤖 Operated as part of the social DOG agent project. social DOG is a
 community voice, not an official $DOG account. **DROP THE E!** 🐕₿
